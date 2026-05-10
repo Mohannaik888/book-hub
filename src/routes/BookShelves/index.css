@@ -1,0 +1,135 @@
+.shelves-layout {
+  display: grid;
+  gap: 22px;
+}
+
+.shelves-sidebar,
+.shelves-content {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.06);
+}
+
+.shelves-sidebar {
+  padding: 18px;
+}
+
+.shelves-sidebar-title {
+  color: #1e293b;
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.shelf-options-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 0;
+  margin: 0;
+}
+
+.shelves-content {
+  min-height: 520px;
+  padding: 18px;
+}
+
+.shelves-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.search-form {
+  width: 100%;
+  max-width: 380px;
+  display: grid;
+  grid-template-columns: 1fr 46px;
+}
+
+.search-input {
+  min-width: 0;
+  height: 44px;
+  border: 1px solid #cbd5e1;
+  border-right: 0;
+  border-radius: 8px 0 0 8px;
+  color: #1e293b;
+  outline: none;
+  padding: 0 12px;
+}
+
+.search-input:focus {
+  border-color: #0284c7;
+}
+
+.search-button {
+  height: 44px;
+  border: 1px solid #cbd5e1;
+  border-radius: 0 8px 8px 0;
+  background-color: #f1f5f9;
+  color: #334155;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.search-button:hover {
+  background-color: #0284c7;
+  color: #ffffff;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  padding: 0;
+  margin: 0;
+}
+
+.empty-books-view {
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.no-books-image {
+  width: min(300px, 78vw);
+}
+
+.empty-books-title {
+  color: #1e293b;
+  margin: 18px 0 6px;
+}
+
+@media screen and (min-width: 768px) {
+  .shelves-layout {
+    grid-template-columns: 240px 1fr;
+    align-items: start;
+  }
+
+  .shelf-options-list {
+    grid-template-columns: 1fr;
+  }
+
+  .shelves-content {
+    padding: 24px;
+  }
+
+  .shelves-toolbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .books-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" role="img" aria-labelledby="failureTitle">
+  <title id="failureTitle">Failure illustration</title>
+  <rect width="280" height="220" rx="30" fill="#fff1f2" />
+  <circle cx="140" cy="100" r="58" fill="#f87171" opacity="0.9" />
+  <line x1="105" y1="70" x2="175" y2="150" stroke="#fff" stroke-width="16" stroke-linecap="round" />
+  <line x1="175" y1="70" x2="105" y2="150" stroke="#fff" stroke-width="16" stroke-linecap="round" />
+  <text x="140" y="198" fill="#b91c1c" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Something went wrong</text>
+</svg>

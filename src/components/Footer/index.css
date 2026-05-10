@@ -1,0 +1,28 @@
+.footer {
+  padding: 28px 16px 36px;
+  text-align: center;
+}
+
+.footer-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+.footer-icon-link {
+  color: #475569;
+  font-size: 22px;
+  transition: color 180ms ease, transform 180ms ease;
+}
+
+.footer-icon-link:hover {
+  color: #0284c7;
+  transform: translateY(-2px);
+}
+
+.footer-text {
+  margin: 14px 0 0;
+  color: #334155;
+  font-weight: 600;
+}

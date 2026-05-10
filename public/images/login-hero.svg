@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="loginHeroTitle">
+  <title id="loginHeroTitle">Login hero illustration</title>
+  <rect width="360" height="240" rx="24" fill="#f8fafc" />
+  <circle cx="120" cy="100" r="44" fill="#38bdf8" opacity="0.85" />
+  <rect x="196" y="58" width="110" height="104" rx="16" fill="#0ea5e9" opacity="0.95" />
+  <rect x="206" y="72" width="90" height="16" rx="8" fill="#fff" />
+  <rect x="206" y="102" width="90" height="16" rx="8" fill="#fff" />
+  <rect x="206" y="132" width="90" height="16" rx="8" fill="#fff" />
+  <text x="40" y="210" fill="#334155" font-family="Arial, sans-serif" font-size="24" font-weight="700">Welcome Back</text>
+</svg>

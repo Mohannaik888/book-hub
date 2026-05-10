@@ -1,0 +1,86 @@
+.home-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.home-title {
+  color: #1e293b;
+  font-size: 30px;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+
+.home-description {
+  max-width: 760px;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.top-rated-section {
+  display: grid;
+  gap: 18px;
+}
+
+.top-rated-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.slider-card {
+  min-height: 340px;
+  padding: 12px 14px 24px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+.top-rated-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 18px;
+}
+
+.find-books-desktop {
+  display: none;
+  align-self: flex-start;
+}
+
+.find-books-mobile {
+  flex: 0 0 auto;
+}
+
+.slick-prev::before,
+.slick-next::before {
+  color: #0284c7;
+}
+
+@media screen and (min-width: 768px) {
+  .home-intro {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  .home-title {
+    font-size: 40px;
+  }
+
+  .find-books-desktop {
+    display: inline-flex;
+  }
+
+  .find-books-mobile {
+    display: none;
+  }
+
+  .slider-card {
+    padding: 16px 34px 28px;
+  }
+}

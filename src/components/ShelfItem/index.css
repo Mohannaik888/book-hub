@@ -1,0 +1,22 @@
+.shelf-list-item {
+  list-style: none;
+}
+
+.shelf-button {
+  width: 100%;
+  border: 0;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #475569;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 10px 12px;
+  text-align: left;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.shelf-button:hover,
+.active-shelf-button {
+  color: #0284c7;
+  background-color: #e0f2fe;
+}

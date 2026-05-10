@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Book Hub logo</title>
+  <rect width="240" height="80" rx="16" fill="#0284c7" />
+  <path d="M36 20h42v40H36z" fill="#fff" opacity="0.9" />
+  <path d="M42 26h30v6H42zm0 12h30v6H42z" fill="#0284c7" />
+  <text x="96" y="48" fill="#fff" font-family="Arial, sans-serif" font-size="22" font-weight="700">Book Hub</text>
+</svg>

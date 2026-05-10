@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" role="img" aria-labelledby="coverPlaceholderTitle">
+  <title id="coverPlaceholderTitle">Book cover placeholder</title>
+  <rect width="200" height="280" rx="20" fill="#cbd5e1" />
+  <rect x="30" y="40" width="140" height="180" rx="14" fill="#fff" />
+  <line x1="50" y1="80" x2="150" y2="80" stroke="#64748b" stroke-width="10" stroke-linecap="round" />
+  <line x1="50" y1="110" x2="150" y2="110" stroke="#64748b" stroke-width="10" stroke-linecap="round" />
+  <line x1="50" y1="140" x2="150" y2="140" stroke="#94a3b8" stroke-width="10" stroke-linecap="round" />
+  <rect x="50" y="190" width="100" height="20" rx="10" fill="#94a3b8" />
+</svg>
